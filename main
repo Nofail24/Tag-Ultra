@@ -10,4 +10,10 @@ screen = pygame.display.set_mode((screen_hight, screen_with))
 pygame.display.pygame.display.set_caption ('TAG ULTRA')
 
 run = True
-while run == True:
+while run :
+
+ for event in pygame.event.get():
+    if event.type == pygame.QUIT:
+        run = False
+ 
+ pygame.quit()
